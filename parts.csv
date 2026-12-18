@@ -1,0 +1,83 @@
+Reference,Sheet,Value,Manufacturer part number or assembly item,KiCad footprint,Manufacturer source,Specification or design note
+C1,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C2,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C3,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C4,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C5,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C6,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C7,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C8,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C9,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C10,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C11,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C12,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C13,12s_input_filter.kicad_sch,220n,C1608X7R1H224K080AB,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB,220n 50V X7R
+C14,BQ76952.kicad_sch,1u,C3216X7R2A105K160AA,Capacitor_SMD:C_1206_3216Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R2A105K160AA,1u 100V X7R
+C15,BQ76952.kicad_sch,2.2u,MSASE21GSB7225KTNA01,Capacitor_SMD:C_0805_2012Metric,https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=MSASE21GSB7225KTNA01&u=M,2.2u 16V X7R
+C16,BQ76952.kicad_sch,10n,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71H103KA01D.html,10n 50V X7R
+C17,BQ76952.kicad_sch,1n,GRM188R71H102KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71H102KA01D.html,1n 50V X7R
+C18,BQ76952.kicad_sch,1n,GRM188R71H102KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71H102KA01D.html,1n 50V X7R
+C19,BQ76952.kicad_sch,100p,GCM1885C2A101JA16D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GCM1885C2A101JA16D.html,100p 100V C0G
+C20,STM32.kicad_sch,10n,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71H103KA01D.html,10n
+C21,STM32.kicad_sch,100n,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n
+C22,STM32.kicad_sch,1u,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C105KA12D.html,1u
+C23,STM32.kicad_sch,100n,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n
+C24,STM32.kicad_sch,100n,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n
+C25,STM32.kicad_sch,100n,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n
+C26,STM32.kicad_sch,4.7u,GRM21BR71C475KA73L,Capacitor_SMD:C_0805_2012Metric,https://psearch.en.murata.com/capacitor/product/GRM21BR71C475KA73L.html,4.7u
+C27,STM32.kicad_sch,10n,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71H103KA01D.html,10n
+C28,STM32.kicad_sch,100n,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n
+C29,STM32.kicad_sch,100n,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n
+C30,BQ76952.kicad_sch,100n,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71H104KA93D.html,"Differential filter capacitor across U1.18 and U1.20, close to U1."
+C70,CAN-bus.kicad_sch,10u / 16V,GRM31CR71C106KA12L,Capacitor_SMD:C_1206_3216Metric,https://psearch.en.murata.com/capacitor/product/GRM31CR71C106KA12L.html,10u / 16V
+C71,CAN-bus.kicad_sch,10u / 16V,GRM31CR71C106KA12L,Capacitor_SMD:C_1206_3216Metric,https://psearch.en.murata.com/capacitor/product/GRM31CR71C106KA12L.html,10u / 16V
+C72,CAN-bus.kicad_sch,100n / 16V,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C104KA01D.html,100n / 16V
+C73,CAN-bus.kicad_sch,1u / 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,https://psearch.en.murata.com/capacitor/product/GRM188R71C105KA12D.html,1u / 16V
+D1,STM32.kicad_sch,GREEN,LTST-C170KGKT,LED_SMD:LED_0805_2012Metric,https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C170KGKT.PDF,GREEN
+D2,BQ76952.kicad_sch,BAT46W-7-F,BAT46W-7-F,Diode_SMD:D_SOD-123,https://www.diodes.com/datasheet/download/BAT46W.pdf,BAT46W-7-F
+D3,STM32.kicad_sch,RED,LTST-C170KRKT,LED_SMD:LED_0805_2012Metric,https://optoelectronics.liteon.com/upload/media/service/Publications/2017ProductCatalog/2017LiteOnCatalog.pdf#page=45,RED
+J1,12s_input_filter.kicad_sch,12S CELL TAPS / MX3.0,43045-1612,Connector_Molex:Molex_Micro-Fit_3.0_43045-1612_2x08_P3.00mm_Vertical,https://www.molex.com/en-us/products/part-detail/430451612,"Reference wiring; Tattu Plus 1.0 manual, p. 4. Header pad to pack signal: 1=B0, 2=B2, 3=B4, 4=B6, 5=B8, 6=B10, 7=B12, 8=NC, 9=B1, 10=B3, 11=B5, 12=B7, 13=B9, 14=B11, 15=NC, 16=NC. Confirm pack and cable cavity map before connecting."
+J2,BQ76952.kicad_sch,12S NTC A,SM02B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,12S NTC A
+J3,BQ76952.kicad_sch,12S NTC B,SM02B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,12S NTC B
+J4,BQ76952.kicad_sch,BQ_WAKE,TSW-102-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,https://www.samtec.com/products/tsw-102-07-g-s,BQ_WAKE
+J5,STM32.kicad_sch,SWD 1.27 mm,FTSH-105-01-L-DV-007-K,P55:Samtec_FTSH-105-01-L-DV-007-K,https://www.samtec.com/products/ftsh-105-01-l-dv-007-k,SWD 1.27 mm
+J6,STM32.kicad_sch,UART 3.3V,TSW-103-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,https://www.samtec.com/products/tsw-103-07-g-s,UART 3.3V
+J7,CAN-bus.kicad_sch,CAN / GH4,SM04B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,"2 = CAN H, 3 = CAN L, 4 = battery-side B0. Connect to the battery side of an isolated CAN repeater. Pin 1 open."
+J8,CAN-bus.kicad_sch,CAN / GH4,SM04B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,"2 = CAN H, 3 = CAN L, 4 = battery-side B0. Connect to the battery side of an isolated CAN repeater. Pin 1 open."
+J9,CAN-bus.kicad_sch,5 V IN / PH2,B2B-PH-K-S(LF)(SN),Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,"1 = 5.0-5.5 V from a floating isolated output, 2 = B0 return. Keep the two sides of the shunt separate."
+J10,BQ76952.kicad_sch,SHUNT SENSE,B2B-XH-A(LF)(SN),Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf,"Keyed sense connector. XHP-2 mating housing. 1 = SH1 battery-side sense screw, 2 = aircraft-side sense screw."
+JP1,CAN-bus.kicad_sch,OPEN,PCB solder bridge,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,https://gitlab.com/kicad/libraries/kicad-footprints/-/tree/master/Jumper.pretty,Normally open. Bridge only when the board is a physical CAN bus endpoint.
+R1,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R2,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R3,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R4,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R5,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R6,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R7,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R8,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R9,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R10,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R11,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R12,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R13,12s_input_filter.kicad_sch,20R,CRCW120620R0FKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,20R 1% 0.25W
+R14,BQ76952.kicad_sch,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,10k 1%
+R15,BQ76952.kicad_sch,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,10k 1%
+R16,BQ76952.kicad_sch,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,10k 1%
+R17,BQ76952.kicad_sch,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K2L,2.2k 1%
+R18,BQ76952.kicad_sch,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K2L,2.2k 1%
+R19,BQ76952.kicad_sch,100R,CRCW1206100RFKEAHP,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20043/crcwhpe3.pdf,100R 1% 0.75W pulse-rated
+R20,STM32.kicad_sch,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,10k
+R21,STM32.kicad_sch,33R,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0733RL,33R
+R22,STM32.kicad_sch,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,10k
+R23,STM32.kicad_sch,1k,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL,1k
+R24,STM32.kicad_sch,1k,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL,1k
+R25,BQ76952.kicad_sch,100R,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100RL,Shunt sense lead to U1.18 (SRP).
+R26,BQ76952.kicad_sch,100R,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100RL,Shunt sense lead to U1.20 (SRN).
+R70,CAN-bus.kicad_sch,120R / 0.25 W,CRCW1206120RFKEA,Resistor_SMD:R_1206_3216Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,120R / 0.25 W
+R71,CAN-bus.kicad_sch,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,Light pull-up biases TXD recessive while PB9 resets.
+SH1,External battery harness (BQ76952 sheet),"100 uOhm, 5%",WSBS8518L1000JTP4,,https://www.vishay.com/docs/30393/wsbs8518p4.pdf,"Off-board four-terminal shunt. Two large cable holes, two M4 Kelvin contacts. At 200 A: 20 mV and 4 W nominal."
+U1,BQ76952.kicad_sch,BQ76952PFBR,BQ76952PFBR,Package_QFP:TQFP-48_7x7mm_P0.5mm,https://www.ti.com/lit/ds/symlink/bq76952.pdf,BQ76952PFBR
+U2,STM32.kicad_sch,STM32L431CCT6,STM32L431CCT6,Package_QFP:LQFP-48_7x7mm_P0.5mm,https://www.st.com/resource/en/datasheet/stm32l431cb.pdf,STM32L431CCT6
+U3,CAN-bus.kicad_sch,LDL1117S33R,LDL1117S33R,Package_TO_SOT_SMD:SOT-223-3_TabPin2,https://www.st.com/resource/en/datasheet/ldl1117.pdf,"Pin-compatible stock drawing. ST LDL1117 pin 1 ground, 2 and tab output, 3 input. Thermal performance depends on PCB copper."
+U4,CAN-bus.kicad_sch,TCAN332D,TCAN332D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,https://www.ti.com/lit/ds/symlink/tcan332.pdf,3.3 V classic CAN at up to 1 Mbit/s. Pins 5 and 8 are NC on TCAN332D; related TCAN33x variants differ.
+Y1,STM32.kicad_sch,8 MHz,ASE-8.000MHZ-L-C-T,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,https://abracon.com/Oscillators/ASEseries.pdf,8 MHz

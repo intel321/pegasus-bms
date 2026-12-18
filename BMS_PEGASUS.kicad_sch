@@ -1,0 +1,271 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2e88189a-e0b4-4a51-818f-76baeee51f81")
+	(paper "A4")
+	(title_block
+		(title "PEGASUS P55 BMS")
+		(date "2026-11-11")
+		(rev "12S-MX30")
+		(comment 1 "MX3.0 sense connector | Reference wiring")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 26.67 19.05)
+		(end 121.92 43.18)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aac02b11-d490-4ca8-98de-312bf4b526db")
+	)
+	(text "PEGASUS P55 BMS | Single 12S pack\n\nJ1: 16 positions, 13 cell taps | J2/J3: pack temperature\nJ10: two sense wires from the battery shunt\nBQ76952 reads cells, temperature and current\nSTM32 reads the BQ over I2C\nIsolated CAN link to Cube, then radio to ground"
+		(exclude_from_sim no)
+		(at 30.988 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f5241fd-0d25-4087-8990-548f5c167bc4")
+	)
+	(text "Cell voltages, probes and shunt current"
+		(exclude_from_sim no)
+		(at 44 61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "90c5400b-1bf6-4c68-8f07-5cc2da717a72")
+	)
+	(text "CAN wiring and regulated 3.3 V supply"
+		(exclude_from_sim no)
+		(at 156 107 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9413d0c7-6988-4d52-8eec-adbfa33bb26e")
+	)
+	(text "J1 and the 13 sense-input filters"
+		(exclude_from_sim no)
+		(at 156 61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a352575b-0801-4ecb-b513-31fe60df917c")
+	)
+	(text "Firmware, clock, LEDs and debug"
+		(exclude_from_sim no)
+		(at 44 107 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e08be400-9d4b-49e9-9bfa-c0c18d7e0756")
+	)
+	(sheet
+		(at 36.83 92.71)
+		(size 82.55 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2260b760-3081-4afd-873d-5330ec3cc6d9")
+		(property "Sheetname" "STM32"
+			(at 36.83 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32.kicad_sch"
+			(at 36.83 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BMS_PEGASUS"
+				(path "/2e88189a-e0b4-4a51-818f-76baeee51f81"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 148.59 46.99)
+		(size 95.25 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8ff62fe3-6f30-47aa-b009-292f19e91cc9")
+		(property "Sheetname" "12s_filter"
+			(at 148.59 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "12s_input_filter.kicad_sch"
+			(at 148.59 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BMS_PEGASUS"
+				(path "/2e88189a-e0b4-4a51-818f-76baeee51f81"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 148.59 92.71)
+		(size 95.25 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e436a21a-70b8-40ed-afb6-909420747433")
+		(property "Sheetname" "CAN"
+			(at 148.59 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN-bus.kicad_sch"
+			(at 148.59 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BMS_PEGASUS"
+				(path "/2e88189a-e0b4-4a51-818f-76baeee51f81"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 36.83 46.99)
+		(size 82.55 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f2243eac-c141-4733-a0d9-6740fc403bff")
+		(property "Sheetname" "BQ76952"
+			(at 36.83 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BQ76952.kicad_sch"
+			(at 36.83 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BMS_PEGASUS"
+				(path "/2e88189a-e0b4-4a51-818f-76baeee51f81"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
